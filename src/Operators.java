@@ -1,3 +1,4 @@
+import java.util.Scanner;
 
 public class Operators {
 
@@ -11,7 +12,28 @@ public class Operators {
 //		Now add 5 to the above number. (25 + 5 – 30)
 //		Subtract the original number from the sum. (30 – 22 = 8)
 //		Print out the solution. It should be 8 no matter what they started with!
-
+		Scanner in = new Scanner(System.in);
+		System.out.println("enter a number");
+		int a = in.nextInt();
+		int b=a;
+		a-=1;
+		a*=3;
+		a+=12;
+		a/=3;
+		a+=5;
+		a-=b;
+		System.out.println(a);
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		in.close();
 	}
 
 }
